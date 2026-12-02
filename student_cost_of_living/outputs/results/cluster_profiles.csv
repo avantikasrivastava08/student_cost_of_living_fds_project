@@ -1,0 +1,4 @@
+cluster_id,students,mean_allowance,mean_expenditure,mean_spending_ratio,mean_balance,mean_year,top_stay,label
+0,37,7189.19,5983.78,0.86,1205.41,2.11,Hostel,"Low-spend, balanced"
+1,21,12952.38,13000.0,1.0,-47.62,3.0,Flat,"High-spend, balanced"
+2,5,4600.0,13000.0,3.08,-8400.0,2.2,Hostel,"High-spend, over-budget"

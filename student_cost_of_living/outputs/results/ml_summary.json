@@ -1,0 +1,177 @@
+{
+  "gradient_descent": {
+    "n": 64,
+    "learning_rate": 0.1,
+    "epochs": 200,
+    "least_squares": {
+      "intercept": 1938.4898742714831,
+      "slope": 0.7831312799405081
+    },
+    "gradient_descent": {
+      "intercept": 1938.4898742714868,
+      "slope": 0.7831312799405078
+    },
+    "final_loss": 0.5260598507884,
+    "loss_at_optimum": 0.5260598507884
+  },
+  "model_comparison": [
+    {
+      "model": "Linear Regression (allowance only)",
+      "MAE": 2411.241,
+      "MSE": 12355269.7394,
+      "RMSE": 3420.7215,
+      "R2": 0.3015,
+      "R2_std": 0.2964,
+      "MAE_std": 535.141
+    },
+    {
+      "model": "Random Forest",
+      "MAE": 2349.7876,
+      "MSE": 12479149.6467,
+      "RMSE": 3421.504,
+      "R2": 0.2877,
+      "R2_std": 0.3597,
+      "MAE_std": 516.8767
+    },
+    {
+      "model": "Ridge Regression (all features)",
+      "MAE": 2530.467,
+      "MSE": 13221100.401,
+      "RMSE": 3507.709,
+      "R2": 0.2487,
+      "R2_std": 0.3988,
+      "MAE_std": 625.443
+    },
+    {
+      "model": "Decision Tree",
+      "MAE": 2610.2722,
+      "MSE": 13532768.5285,
+      "RMSE": 3574.1817,
+      "R2": 0.2296,
+      "R2_std": 0.4096,
+      "MAE_std": 664.3427
+    },
+    {
+      "model": "KNN (k=5)",
+      "MAE": 2805.5794,
+      "MSE": 15355647.3464,
+      "RMSE": 3808.3448,
+      "R2": 0.1335,
+      "R2_std": 0.4081,
+      "MAE_std": 637.4547
+    },
+    {
+      "model": "Linear Regression (all features)",
+      "MAE": 2710.5616,
+      "MSE": 17049162.091,
+      "RMSE": 3907.5197,
+      "R2": 0.0511,
+      "R2_std": 0.6032,
+      "MAE_std": 746.2462
+    },
+    {
+      "model": "Baseline (mean)",
+      "MAE": 3639.5081,
+      "MSE": 20026871.1209,
+      "RMSE": 4399.154,
+      "R2": -0.0856,
+      "R2_std": 0.1063,
+      "MAE_std": 686.5772
+    }
+  ],
+  "best_model": "Random Forest",
+  "top_overall_model": "Linear Regression (allowance only)",
+  "rf_importance": [
+    {
+      "feature": "allowance",
+      "importance": 0.6696
+    },
+    {
+      "feature": "year",
+      "importance": 0.1244
+    },
+    {
+      "feature": "stay_group_Flat",
+      "importance": 0.0622
+    },
+    {
+      "feature": "age",
+      "importance": 0.0351
+    },
+    {
+      "feature": "course_group_BTech",
+      "importance": 0.0203
+    },
+    {
+      "feature": "locality_Out-campus",
+      "importance": 0.0179
+    },
+    {
+      "feature": "stay_group_Hostel",
+      "importance": 0.0136
+    },
+    {
+      "feature": "campus_Bidholi",
+      "importance": 0.0111
+    },
+    {
+      "feature": "gender_Female",
+      "importance": 0.0111
+    },
+    {
+      "feature": "locality_In-campus",
+      "importance": 0.0108
+    }
+  ],
+  "clustering": {
+    "best_k": 3,
+    "silhouette": 0.513145462679554,
+    "silhouette_by_k": {
+      "2": 0.4492523492004817,
+      "3": 0.513145462679554,
+      "4": 0.4621301847230577,
+      "5": 0.46931443890349134,
+      "6": 0.44594227079554594
+    },
+    "pca_explained_variance": [
+      0.5623532594132127,
+      0.41413721228074507
+    ],
+    "n": 63,
+    "profiles": [
+      {
+        "cluster_id": 0,
+        "students": 37,
+        "mean_allowance": 7189.19,
+        "mean_expenditure": 5983.78,
+        "mean_spending_ratio": 0.86,
+        "mean_balance": 1205.41,
+        "mean_year": 2.11,
+        "top_stay": "Hostel",
+        "label": "Low-spend, balanced"
+      },
+      {
+        "cluster_id": 1,
+        "students": 21,
+        "mean_allowance": 12952.38,
+        "mean_expenditure": 13000.0,
+        "mean_spending_ratio": 1.0,
+        "mean_balance": -47.62,
+        "mean_year": 3.0,
+        "top_stay": "Flat",
+        "label": "High-spend, balanced"
+      },
+      {
+        "cluster_id": 2,
+        "students": 5,
+        "mean_allowance": 4600.0,
+        "mean_expenditure": 13000.0,
+        "mean_spending_ratio": 3.08,
+        "mean_balance": -8400.0,
+        "mean_year": 2.2,
+        "top_stay": "Hostel",
+        "label": "High-spend, over-budget"
+      }
+    ]
+  }
+}

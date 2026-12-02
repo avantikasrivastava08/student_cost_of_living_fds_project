@@ -1,0 +1,271 @@
+{
+  "n_total": 80,
+  "n_used": 71,
+  "n_excluded_outlier": 1,
+  "expenditure_mean": 8462.028169014084,
+  "expenditure_ci95": [
+    7409.215010739898,
+    9514.84132728827
+  ],
+  "probabilities": {
+    "P(expenditure > allowance) - empirical": 0.296875,
+    "P(expenditure > 10000) - empirical": 0.28169014084507044,
+    "P(expenditure > 10000) - Normal model": 0.3647575052437898,
+    "P(5000 <= expenditure <= 10000) - empirical": 0.5211267605633803,
+    "P(5000 <= expenditure <= 10000) - Normal model": 0.4170587836989237,
+    "Standard error of the mean (sampling distribution)": 527.8748334858354
+  },
+  "tests": [
+    {
+      "test": "Paired t-test (one-tailed): expenditure vs allowance",
+      "statistic": 0.0928610827600847,
+      "p_value": 0.4631542999131446,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.011607635345010588,
+      "robust_p_value": 0.8345680489004452,
+      "robust_decision": "Fail to reject H0",
+      "note": "mean difference = 38 Rs"
+    },
+    {
+      "test": "One-sample t-test (two-tailed): spending ratio vs 1",
+      "statistic": 0.9520603916757857,
+      "p_value": 0.34476331125418386,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.1199483347375656,
+      "robust_p_value": 0.06151198169092815,
+      "robust_decision": "Fail to reject H0",
+      "note": "mean ratio = 1.08"
+    },
+    {
+      "test": "Independent t-test: Hostel vs Flat expenditure",
+      "statistic": -4.287310874050121,
+      "p_value": 0.0002497967476959242,
+      "decision": "Reject H0",
+      "effect_size": -1.431470722883638,
+      "robust_p_value": 0.00011589221501178062,
+      "robust_decision": "Reject H0",
+      "note": "Hostel mean = 6,602.86; Flat mean = 12,333.33"
+    },
+    {
+      "test": "Independent t-test: Hostel vs PG expenditure",
+      "statistic": -2.975576830836886,
+      "p_value": 0.006223838523748863,
+      "decision": "Reject H0",
+      "effect_size": -0.7963593171774892,
+      "robust_p_value": 0.0034343116958143877,
+      "robust_decision": "Reject H0",
+      "note": "Hostel mean = 6,602.86; PG mean = 9,020.00"
+    },
+    {
+      "test": "Independent t-test: Male vs Female expenditure",
+      "statistic": 1.5180400390587012,
+      "p_value": 0.13519611805272516,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.38466983967462026,
+      "robust_p_value": 0.2235861394992703,
+      "robust_decision": "Fail to reject H0",
+      "note": "Male mean = 9,454.84; Female mean = 7,763.64"
+    },
+    {
+      "test": "Independent t-test: Bidholi vs Kandoli expenditure",
+      "statistic": -2.073419155116924,
+      "p_value": 0.06468571467891407,
+      "decision": "Fail to reject H0",
+      "effect_size": -0.7965395208825745,
+      "robust_p_value": 0.030892694855093036,
+      "robust_decision": "Reject H0",
+      "note": "Bidholi mean = 7,996.67; Kandoli mean = 11,222.22"
+    },
+    {
+      "test": "Independent t-test: Hostel vs Flat spending ratio",
+      "statistic": 0.5259209097688599,
+      "p_value": 0.6015316333676058,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.13616541603521104,
+      "robust_p_value": 0.05788485649465462,
+      "robust_decision": "Fail to reject H0",
+      "note": "Hostel mean = 1.05; Flat mean = 0.98"
+    },
+    {
+      "test": "One-way ANOVA: expenditure across accommodation types",
+      "statistic": 13.856581909212958,
+      "p_value": 1.1287407960899099e-05,
+      "decision": "Reject H0",
+      "effect_size": 0.3159521628451875,
+      "robust_p_value": 4.2785428476755586e-05,
+      "robust_decision": "Reject H0",
+      "note": "groups: Flat(n=18), Hostel(n=35), PG(n=10); excluded (n<5): Home, Other/Mixed"
+    },
+    {
+      "test": "One-way ANOVA: expenditure across course groups",
+      "statistic": 0.07262352997478297,
+      "p_value": 0.9744403848395421,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.0032902083377700665,
+      "robust_p_value": 0.9649032888198191,
+      "robust_decision": "Fail to reject H0",
+      "note": "groups: B.Des(n=12), B.Pharma(n=11), BBA(n=14), BTech(n=33)"
+    },
+    {
+      "test": "One-way ANOVA: expenditure across years of study",
+      "statistic": 7.545296430971424,
+      "p_value": 0.0002126160306539349,
+      "decision": "Reject H0",
+      "effect_size": 0.26127612329784905,
+      "robust_p_value": 0.0001643383894131039,
+      "robust_decision": "Reject H0",
+      "note": "groups: Year 1(n=15), Year 2(n=25), Year 3(n=16), Year 4(n=12)"
+    },
+    {
+      "test": "Pearson correlation: allowance vs expenditure",
+      "statistic": 0.6884331116467307,
+      "p_value": 3.2432554471039524e-10,
+      "decision": "Reject H0",
+      "effect_size": 0.4739401492116,
+      "robust_p_value": 8.0770282421727e-11,
+      "robust_decision": "Reject H0",
+      "note": "Pearson r = 0.69; Spearman rho = 0.70"
+    },
+    {
+      "test": "Pearson correlation: age vs expenditure",
+      "statistic": 0.33110374601248815,
+      "p_value": 0.005453334438579727,
+      "decision": "Reject H0",
+      "effect_size": 0.10962969062350227,
+      "robust_p_value": 2.102343243077858e-05,
+      "robust_decision": "Reject H0",
+      "note": "Pearson r = 0.33; Spearman rho = 0.49"
+    },
+    {
+      "test": "Pearson correlation: year vs expenditure",
+      "statistic": 0.48538752904991567,
+      "p_value": 2.7243014859061155e-05,
+      "decision": "Reject H0",
+      "effect_size": 0.23560105335718273,
+      "robust_p_value": 1.0567126714844627e-05,
+      "robust_decision": "Reject H0",
+      "note": "Pearson r = 0.49; Spearman rho = 0.51"
+    },
+    {
+      "test": "Pearson correlation: allowance vs spending_ratio",
+      "statistic": -0.3078067244091157,
+      "p_value": 0.01412300258517415,
+      "decision": "Reject H0",
+      "effect_size": 0.09474497959146931,
+      "robust_p_value": 0.4614519679580294,
+      "robust_decision": "Fail to reject H0",
+      "note": "Pearson r = -0.31; Spearman rho = 0.09"
+    },
+    {
+      "test": "Chi-square: accommodation vs gender",
+      "statistic": 11.673900293255132,
+      "p_value": 0.019948358905109487,
+      "decision": "Reject H0",
+      "effect_size": 0.4270886232178416,
+      "robust_p_value": NaN,
+      "robust_decision": "",
+      "note": "50% of cells have expected count < 5 (result unreliable)"
+    },
+    {
+      "test": "Chi-square: accommodation vs campus",
+      "statistic": 13.230261437908496,
+      "p_value": 0.010203815431005916,
+      "decision": "Reject H0",
+      "effect_size": 0.4378845959724756,
+      "robust_p_value": NaN,
+      "robust_decision": "",
+      "note": "70% of cells have expected count < 5 (result unreliable)"
+    },
+    {
+      "test": "Chi-square: course vs accommodation",
+      "statistic": 14.890151515151516,
+      "p_value": 0.24749882290002545,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.2662808355955858,
+      "robust_p_value": NaN,
+      "robust_decision": "",
+      "note": "75% of cells have expected count < 5 (result unreliable)"
+    },
+    {
+      "test": "Chi-square: gender vs spending behaviour",
+      "statistic": 2.5499076354679806,
+      "p_value": 0.27944387327470305,
+      "decision": "Fail to reject H0",
+      "effect_size": 0.2115070251194434,
+      "robust_p_value": NaN,
+      "robust_decision": "",
+      "note": "17% of cells have expected count < 5"
+    }
+  ],
+  "correlation_allowance_expenditure": {
+    "pair": "allowance vs expenditure",
+    "n": 64,
+    "pearson_r": 0.6884331116467307,
+    "pearson_p": 3.2432554471039524e-10,
+    "spearman_rho": 0.7047354580949605,
+    "spearman_p": 8.0770282421727e-11,
+    "r_squared": 0.4739401492116
+  },
+  "descriptive": {
+    "allowance": {
+      "n": 64,
+      "mean": 8765.625,
+      "median": 8500.0,
+      "mode": 6000.0,
+      "variance": 14341021.825396825,
+      "std": 3786.9541620406267,
+      "min": 0.0,
+      "max": 18000.0,
+      "skewness": 0.1758920520673272,
+      "kurtosis": -0.35489742489492215,
+      "shapiro_W": 0.9877137045360518,
+      "shapiro_p": 0.776741095392429,
+      "normal_at_5pct": true
+    },
+    "expenditure": {
+      "n": 71,
+      "mean": 8462.028169014084,
+      "median": 8000.0,
+      "mode": 4000.0,
+      "variance": 19784280.6277666,
+      "std": 4447.952408442181,
+      "min": 0.0,
+      "max": 20000.0,
+      "skewness": 0.5700990327474309,
+      "kurtosis": -0.20186492761360197,
+      "shapiro_W": 0.9627368628083637,
+      "shapiro_p": 0.03349411242440329,
+      "normal_at_5pct": false
+    },
+    "spending_ratio": {
+      "n": 63,
+      "mean": 1.0819543769333684,
+      "median": 0.8888888888888888,
+      "mode": 0.8333333333333334,
+      "variance": 0.46682688531151234,
+      "std": 0.6832473090408131,
+      "min": 0.0,
+      "max": 5.0,
+      "skewness": 3.807991336075775,
+      "kurtosis": 16.964034627385303,
+      "shapiro_W": 0.5084192834787409,
+      "shapiro_p": 3.3286281402153287e-13,
+      "normal_at_5pct": false
+    },
+    "balance": {
+      "n": 64,
+      "mean": -37.5,
+      "median": 1000.0,
+      "mode": 1000.0,
+      "variance": 10436984.126984127,
+      "std": 3230.632155938544,
+      "min": -12000.0,
+      "max": 12000.0,
+      "skewness": -0.863253314205598,
+      "kurtosis": 5.473205099701735,
+      "shapiro_W": 0.7490642557409514,
+      "shapiro_p": 4.07243548214839e-09,
+      "normal_at_5pct": false
+    }
+  }
+}

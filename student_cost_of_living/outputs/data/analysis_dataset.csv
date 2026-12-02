@@ -1,0 +1,81 @@
+student_id,allowance,expenditure,spending_ratio,balance,overspender,spending_category,allowance_band,expenditure_outlier,allowance_zero,stay,stay_detail,stay_group,age,gender,locality,campus,year,course,course_group
+STU001,10000.0,12500.0,1.25,-2500.0,True,Overspender (>105%),Medium (5k-10k),False,False,Hostel,Out-campus Hostel,Hostel,19.0,Female,Out-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU002,3000.0,4000.0,1.3333333333333333,-1000.0,True,Overspender (>105%),Low (<=5k),False,False,Hostel,Out-campus Hostel,Hostel,19.0,Female,Out-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU003,5000.0,10000.0,2.0,-5000.0,True,Overspender (>105%),Low (<=5k),False,False,Hostel,Out-campus Hostel,Hostel,18.0,,Out-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU004,3000.0,4000.0,1.3333333333333333,-1000.0,True,Overspender (>105%),Low (<=5k),False,False,Flat,Flat,Flat,19.0,,Out-campus,Bidholi,2.0,BTech Cyber,BTech
+STU005,15000.0,12000.0,0.8,3000.0,False,Saver (<80% spent),High (>10k),False,False,Flat,Flat,Flat,20.0,,Out-campus,Bidholi,2.0,B.Des,B.Des
+STU006,5000.0,13000.0,2.6,-8000.0,True,Overspender (>105%),Low (<=5k),False,False,Home,Home,Home,20.0,,,Bidholi,2.0,BTech CSE Data Science,BTech
+STU007,4000.0,,,,False,,Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,20.0,Female,In-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU008,2000.0,10000.0,5.0,-8000.0,True,Overspender (>105%),Low (<=5k),False,False,PG,PG,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU009,6000.0,5500.0,0.9166666666666666,500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,In-campus,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,2.0,BTech Aerospace,BTech
+STU010,10000.0,9000.0,0.9,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,In-campus,In-campus Hostel,Hostel,19.0,Female,In-campus,Bidholi,2.0,BTech CSE Data Science,BTech
+STU011,4000.0,3200.0,0.8,800.0,False,Saver (<80% spent),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Male,In-campus,Bidholi,1.0,BTech CS,BTech
+STU012,5000.0,4100.0,0.82,900.0,False,Balanced (80-105%),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,1.0,BBA,BBA
+STU013,6000.0,5500.0,0.9166666666666666,500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus,Out-campus (unspecified),Other/Mixed,19.0,Male,Out-campus,Bidholi,1.0,BTech CS,BTech
+STU014,3500.0,,,,False,,Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Des,B.Des
+STU015,7000.0,6200.0,0.8857142857142857,800.0,False,Balanced (80-105%),Medium (5k-10k),False,False,PG,PG,PG,19.0,Male,Out-campus,Bidholi,1.0,BTech CS,BTech
+STU016,,3600.0,,,False,,,False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Pharma,B.Pharma
+STU017,5000.0,60000.0,12.0,-55000.0,True,Overspender (>105%),Low (<=5k),True,False,Out-campus Hostel,Out-campus Hostel,Hostel,19.0,Male,Out-campus,Bidholi,1.0,BTech CS,BTech
+STU018,8000.0,6500.0,0.8125,1500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Flat,Flat,Flat,19.0,Female,Out-campus,Bidholi,1.0,BBA,BBA
+STU019,3000.0,2500.0,0.8333333333333334,500.0,False,Balanced (80-105%),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,25.0,Male,In-campus,Bidholi,1.0,BTech CS,BTech
+STU020,,5000.0,,,False,,,False,False,Home,Home,Home,19.0,Female,Out-campus,Kandoli,1.0,B.Des,B.Des
+STU021,8000.0,7000.0,0.875,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,19.0,Male,Out-campus,Bidholi,2.0,BTech CS,BTech
+STU022,7000.0,5500.0,0.7857142857142857,1500.0,False,Saver (<80% spent),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,19.0,Female,In-campus,Bidholi,2.0,BBA,BBA
+STU023,12000.0,14000.0,1.1666666666666667,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,20.0,Male,Out-campus,Bidholi,2.0,BTech CS,BTech
+STU024,5000.0,14000.0,2.8,-9000.0,True,Overspender (>105%),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,19.0,Female,In-campus,Bidholi,2.0,B.Pharma,B.Pharma
+STU025,9000.0,8000.0,0.8888888888888888,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,PG,PG,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CS,BTech
+STU026,10000.0,9000.0,0.9,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,20.0,Female,Out-campus,Bidholi,2.0,B.Des,B.Des
+STU027,6000.0,5000.0,0.8333333333333334,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,,Male,In-campus,Bidholi,2.0,BTech CS,BTech
+STU028,8000.0,7200.0,0.9,800.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,19.0,Female,Out-campus,Bidholi,2.0,BBA,BBA
+STU029,,3500.0,,,False,,,False,False,In-campus Hostel,In-campus Hostel,Hostel,19.0,Male,In-campus,Bidholi,2.0,B.Pharma,B.Pharma
+STU030,11000.0,10000.0,0.9090909090909091,1000.0,False,Balanced (80-105%),High (>10k),False,False,Flat,Flat,Flat,20.0,Female,Out-campus,Kandoli,2.0,BBA,BBA
+STU031,12000.0,0.0,0.0,12000.0,False,Saver (<80% spent),High (>10k),False,False,Flat,Flat,Flat,20.0,Male,Out-campus,Bidholi,3.0,BTech CS,BTech
+STU032,9000.0,7500.0,0.8333333333333334,1500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Flat,Flat,Flat,20.0,Female,In-campus,Bidholi,3.0,B.Des,B.Des
+STU033,15000.0,17000.0,1.1333333333333333,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Male,Out-campus,Bidholi,3.0,BTech CS,BTech
+STU034,10000.0,8500.0,0.85,1500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,PG,PG,PG,20.0,Male,Out-campus,Bidholi,3.0,BBA,BBA
+STU035,8000.0,7000.0,0.875,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,20.0,Male,Out-campus,Bidholi,3.0,B.Pharma,B.Pharma
+STU036,,5800.0,,,False,,,False,False,In-campus Hostel,In-campus Hostel,Hostel,20.0,Female,In-campus,Bidholi,3.0,BTech CS,BTech
+STU037,13000.0,14500.0,1.1153846153846154,-1500.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Male,Out-campus,Kandoli,3.0,B.Pharma,B.Pharma
+STU038,11000.0,,,,False,,High (>10k),False,False,PG,PG,PG,20.0,Female,Out-campus,Bidholi,3.0,B.Des,B.Des
+STU039,9000.0,8200.0,0.9111111111111111,800.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,20.0,Male,In-campus,Bidholi,3.0,BBA,BBA
+STU040,6000.0,5000.0,0.8333333333333334,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Hostel,In-campus Hostel,Hostel,20.0,Female,In-campus,Bidholi,3.0,B.Pharma,B.Pharma
+STU041,14000.0,13000.0,0.9285714285714286,1000.0,False,Balanced (80-105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Male,Out-campus,Bidholi,4.0,BTech CS,BTech
+STU042,12000.0,10000.0,0.8333333333333334,2000.0,False,Balanced (80-105%),High (>10k),False,False,PG,PG,PG,21.0,Female,Out-campus,Bidholi,4.0,BBA,BBA
+STU043,10000.0,9000.0,0.9,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,21.0,Male,Out-campus,Bidholi,,BTech CS,BTech
+STU044,8000.0,,,,False,,Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,21.0,Female,In-campus,Bidholi,4.0,B.Des,B.Des
+STU045,18000.0,20000.0,1.1111111111111112,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Male,Out-campus,,4.0,BTech CS,BTech
+STU046,11000.0,9500.0,0.8636363636363636,1500.0,False,Balanced (80-105%),High (>10k),False,False,PG,PG,PG,21.0,Female,Out-campus,Bidholi,4.0,BTech CS,BTech
+STU047,8000.0,6000.0,0.75,2000.0,False,Saver (<80% spent),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,21.0,Male,In-campus,Bidholi,4.0,BBA,BBA
+STU048,15000.0,13000.0,0.8666666666666667,2000.0,False,Balanced (80-105%),High (>10k),False,False,Flat,Flat,Flat,17.0,Female,Out-campus,Bidholi,4.0,B.Des,B.Des
+STU049,5000.0,4000.0,0.8,1000.0,False,Saver (<80% spent),Low (<=5k),False,False,PG/Hostel,PG/Hostel,Other/Mixed,18.0,Male,In-campus,Bidholi,1.0,BTech CS,BTech
+STU050,6000.0,5000.0,0.8333333333333334,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,19.0,,Out-campus,Bidholi,1.0,B.Pharma,B.Pharma
+STU051,8000.0,,,,False,,Medium (5k-10k),False,False,Flat,Flat,Flat,19.0,Male,Out-campus,Bidholi,1.0,BBA,BBA
+STU052,4000.0,3000.0,0.75,1000.0,False,Saver (<80% spent),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,Out-campus,Bidholi,1.0,B.Des,B.Des
+STU053,7000.0,6000.0,0.8571428571428571,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,PG,PG,PG,19.0,Male,Out-campus,Kandoli,1.0,BTech CS,BTech
+STU054,,4000.0,,,False,,,False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,1.0,BBA,BBA
+STU055,10000.0,11000.0,1.1,-1000.0,True,Overspender (>105%),Medium (5k-10k),False,False,Flat,Flat,Flat,19.0,Male,Out-campus,Bidholi,1.0,B.Des,B.Des
+STU056,6000.0,5500.0,0.9166666666666666,500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,19.0,Female,Out-campus,Bidholi,3.0,B.Des,B.Des
+STU057,8000.0,9500.0,1.1875,-1500.0,True,Overspender (>105%),Medium (5k-10k),False,False,PG,PG,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CS,BTech
+STU058,7000.0,5500.0,0.7857142857142857,1500.0,False,Saver (<80% spent),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,19.0,Female,In-campus,Bidholi,2.0,B.Pharma,B.Pharma
+STU059,13000.0,15000.0,1.1538461538461537,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,20.0,Male,Out-campus,Kandoli,2.0,BBA,BBA
+STU060,9000.0,8000.0,0.8888888888888888,1000.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,21.0,Female,Out-campus,Bidholi,2.0,BTech CS,BTech
+STU061,0.0,4000.0,,-4000.0,True,,Low (<=5k),False,True,In-campus Hostel,In-campus Hostel,Hostel,19.0,Male,In-campus,Bidholi,2.0,B.Des,B.Des
+STU062,12000.0,10500.0,0.875,1500.0,False,Balanced (80-105%),High (>10k),False,False,PG,PG,PG,20.0,Female,Out-campus,Kandoli,2.0,BBA,BBA
+STU063,10000.0,,,,False,,Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,20.0,Male,Out-campus,Bidholi,3.0,BTech CS,BTech
+STU064,8000.0,6500.0,0.8125,1500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,20.0,Female,In-campus,Bidholi,3.0,BTech CS,BTech
+STU065,14000.0,16000.0,1.1428571428571428,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Female,,Bidholi,3.0,B.Des,B.Des
+STU066,12000.0,11000.0,0.9166666666666666,1000.0,False,Balanced (80-105%),High (>10k),False,False,Flat/PG,Flat/PG,Other/Mixed,20.0,Male,Out-campus,Kandoli,3.0,BTech CS,BTech
+STU067,9000.0,7500.0,0.8333333333333334,1500.0,False,Balanced (80-105%),Medium (5k-10k),False,False,Out-campus Hostel,Out-campus Hostel,Hostel,20.0,,Out-campus,Bidholi,3.0,BBA,BBA
+STU068,6000.0,18000.0,3.0,-12000.0,True,Overspender (>105%),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,20.0,Male,In-campus,Bidholi,3.0,BTech CS,BTech
+STU069,12000.0,14000.0,1.1666666666666667,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Female,Out-campus,Bidholi,4.0,BBA,BBA
+STU070,13000.0,12000.0,0.9230769230769231,1000.0,False,Balanced (80-105%),High (>10k),False,False,PG,PG,PG,21.0,Male,Out-campus,Bidholi,,BTech CS,BTech
+STU071,10000.0,8000.0,0.8,2000.0,False,Saver (<80% spent),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,22.0,Female,In-campus,Bidholi,4.0,B.Des,B.Des
+STU072,17000.0,19000.0,1.1176470588235294,-2000.0,True,Overspender (>105%),High (>10k),False,False,Flat,Flat,Flat,21.0,Male,Out-campus,Kandoli,4.0,B.Pharma,B.Pharma
+STU073,11000.0,9000.0,0.8181818181818182,2000.0,False,Balanced (80-105%),High (>10k),False,False,Home,Home,Home,21.0,Female,Out-campus,Bidholi,4.0,B.Pharma,B.Pharma
+STU074,8000.0,,,,False,,Medium (5k-10k),False,False,PG,PG,PG,21.0,Male,Out-campus,Bidholi,4.0,BBA,BBA
+STU075,7000.0,5500.0,0.7857142857142857,1500.0,False,Saver (<80% spent),Medium (5k-10k),False,False,In-campus Hostel,In-campus Hostel,Hostel,21.0,Female,In-campus,Bidholi,4.0,BTech CS,BTech
+STU076,,15500.0,,,False,,,False,False,Flat,Flat,Flat,21.0,Male,Out-campus,Bidholi,4.0,BTech CS,BTech
+STU077,12000.0,10000.0,0.8333333333333334,2000.0,False,Balanced (80-105%),High (>10k),False,False,Home,Home,Home,20.0,Female,Out-campus,Kandoli,3.0,B.Pharma,B.Pharma
+STU078,5000.0,4000.0,0.8,1000.0,False,Saver (<80% spent),Low (<=5k),False,False,In-campus Hostel,In-campus Hostel,Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Des,B.Des
+STU079,,,,,False,,,False,False,,,,,,,Bidholi,,,
+STU080,,4.0,,,False,,,False,False,,,,,,,,,,

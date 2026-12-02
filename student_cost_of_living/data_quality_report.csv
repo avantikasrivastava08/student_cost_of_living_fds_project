@@ -1,0 +1,11 @@
+Column,Missing Values,Data Type
+student_id,0,str
+allowance,8,float64
+expenditure,8,float64
+stay,2,str
+age,3,float64
+gender,8,str
+locality,4,str
+campus,2,str
+year,5,float64
+course,2,str

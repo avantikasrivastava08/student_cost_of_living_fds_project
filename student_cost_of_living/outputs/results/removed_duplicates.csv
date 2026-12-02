@@ -1,0 +1,6 @@
+student_id,allowance,expenditure,stay,age,gender,locality,campus,year,course
+STU081,4000.0,3200.0,In-campus Hostel,18.0,Male,In-campus,Bidholi,1.0,BTech CS
+STU082,8000.0,6500.0,Flat,19.0,Female,Out-campus,Bidholi,1.0,BBA
+STU083,12000.0,0.0,Flat,20.0,Male,Out-campus,Bidholi,3.0,BTech CS
+STU084,11000.0,9500.0,PG,21.0,Female,Out-campus,Bidholi,4.0,B Tech Computer Science
+STU085,13000.0,12000.0,PG,21.0,Male,Out-campus,Bidholi,,BTech CS

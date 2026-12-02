@@ -1,0 +1,86 @@
+student_id,allowance,expenditure,stay,age,gender,locality,campus,year,course
+STU001,10000.0,12500.0,Hostel,19.0,Female,Out-campus,Bidholi,2.0,BTech CSE Data Science
+STU002,3000.0,4000.0,Hostel,19.0,Female,Out-campus,Bidholi,2.0,BTech CSE Data Science
+STU003,5000.0,10000.0,Hostel,18.0,,Out-campus,Bidholi,2.0,BTech CSE Data Science
+STU004,3000.0,4000.0,Flat,19.0,,Out-campus,Bidholi,2.0,BTech Cyber
+STU005,15000.0,12000.0,Flat,20.0,,Out-campus,Bidholi,2.0,Design
+STU006,5000.0,13000.0,Home,20.0,,,Bidholi,2.0,BTech CSE Data Science
+STU007,4000.0,,In-campus Hostel,20.0,Female,In-campus,Bidholi,2.0,BTech CSE Data Science
+STU008,2000.0,10000.0,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CSE Data Science
+STU009,6000.0,5500.0,In-campus,18.0,Female,In-campus,Bidholi,2.0,BTech Aerospace
+STU010,10000.0,9000.0,In-campus,19.0,Female,In-campus,Bidholi,2.0,BTech CSE Data Science
+STU011,4000.0,3200.0,In-campus Hostel,18.0,Male,In-campus,Bidholi,1.0,BTech CS
+STU012,5000.0,4100.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,1.0,BBA
+STU013,6000.0,5500.0,Out-campus,19.0,Male,Out-campus,Bidholi,1.0,BTech CS
+STU014,3500.0,,In-campus Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Des
+STU015,7000.0,6200.0,PG,19.0,Male,Out-campus,Bidholi,1.0,BTech CSE
+STU016,,3600.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Pharma
+STU017,5000.0,60000.0,Out-campus Hostel,19.0,Male,Out-campus,Bidholi,1.0,BTech CS
+STU018,8000.0,6500.0,Flat,19.0,Female,Out-campus,Bidholi,1.0,BBA
+STU019,3000.0,2500.0,In-campus Hostel,25.0,Male,In-campus,Bidholi,1.0,BTech CS
+STU020,,5000.0,Home,19.0,Female,Out-campus,Kandoli,1.0,B.Des
+STU021,8000.0,7000.0,Out-campus Hostel,19.0,Male,Out-campus,Bidholi,2.0,BTech CS
+STU022,7000.0,5500.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2.0,BBA
+STU023,12000.0,14000.0,Flat,20.0,Male,Out-campus,Bidholi,2.0,BTech CS
+STU024,5000.0,14000.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2.0,B.Pharma
+STU025,9000.0,8000.0,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CS
+STU026,10000.0,9000.0,In-campus Hostel,20.0,Female,Out-campus,Bidholi,2.0,B.Des
+STU027,6000.0,5000.0,In-campus Hostel,,Male,In-campus,Bidholi,2.0,BTech CS
+STU028,8000.0,7200.0,Out-campus Hostel,19.0,Female,Out-campus,Bidholi,2.0,BBA
+STU029,,3500.0,In-campus Hostel,19.0,Male,In-campus,Bidholi,2.0,B.Pharma
+STU030,11000.0,10000.0,Flat,20.0,Female,Out-campus,Kandoli,2.0,BBA
+STU031,12000.0,0.0,Flat,20.0,Male,Out-campus,Bidholi,3.0,BTech CS
+STU032,9000.0,7500.0,Flat,20.0,Female,In-campus,Bidholi,3.0,B.Des
+STU033,15000.0,17000.0,Flat,21.0,Male,Out-campus,Bidholi,3.0,BTech CS
+STU034,10000.0,8500.0,PG,20.0,Male,Out-campus,Bidholi,3.0,BBA
+STU035,8000.0,7000.0,Out-campus Hostel,20.0,Male,Out-campus,Bidholi,3.0,B.Pharma
+STU036,,5800.0,In-campus Hostel,20.0,Female,In-campus,Bidholi,3.0,BTech CS
+STU037,13000.0,14500.0,Flat,21.0,Male,Out-campus,Kandoli,3.0,B. Pharma
+STU038,11000.0,,PG,20.0,Female,Out-campus,Bidholi,3.0,B.Des
+STU039,9000.0,8200.0,Out-campus Hostel,20.0,Male,In-campus,Bidholi,3.0,BBA
+STU040,6000.0,5000.0,Hostel,20.0,Female,In-campus,Bidholi,3.0,B.Pharma
+STU041,14000.0,13000.0,Flat,21.0,Male,Out-campus,Bidholi,4.0,BTech CS
+STU042,12000.0,10000.0,PG,21.0,Female,Out-campus,Bidholi,4.0,BBA
+STU043,10000.0,9000.0,Out-campus Hostel,21.0,Male,Out-campus,Bidholi,,BTech CS
+STU044,8000.0,,In-campus Hostel,21.0,Female,In-campus,Bidholi,4.0,B.Des
+STU045,18000.0,20000.0,Flat,21.0,Male,Out-campus,,4.0,BTech CS
+STU046,11000.0,9500.0,PG,21.0,Female,Out-campus,Bidholi,4.0,B Tech Computer Science
+STU047,8000.0,6000.0,In-campus Hostel,21.0,Male,In-campus,Bidholi,4.0,BBA
+STU048,15000.0,13000.0,Flat,17.0,Female,Out-campus,Bidholi,4.0,B.Des
+STU049,5000.0,4000.0,PG/Hostel,18.0,Male,In-campus,Bidholi,1.0,BTech CS
+STU050,6000.0,5000.0,Out-campus Hostel,19.0,,Out-campus,Bidholi,1.0,B.Pharma
+STU051,8000.0,,Flat,19.0,Male,Out-campus,Bidholi,1.0,BBA
+STU052,4000.0,3000.0,In-campus Hostel,18.0,Female,Out-campus,Bidholi,1.0,B.Des
+STU053,7000.0,6000.0,PG,19.0,Male,Out-campus,Kandoli,1.0,BTech CS
+STU054,,4000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,1.0,BBA
+STU055,10000.0,11000.0,Flat,19.0,Male,Out-campus,Bidholi,1.0,B.Des
+STU056,6000.0,5500.0,Out-campus Hostel,19.0,Female,Out-campus,Bidholi,3.0,B.Des
+STU057,8000.0,9500.0,PG,19.0,Male,Out-campus,Bidholi,2.0,BTech CS
+STU058,7000.0,5500.0,In-campus Hostel,19.0,Female,In-campus,Bidholi,2.0,B.Pharma
+STU059,13000.0,15000.0,Flat,20.0,Male,Out-campus,Kandoli,2.0,BBA
+STU060,9000.0,8000.0,Out-campus Hostel,21.0,Female,Out-campus,Bidholi,2.0,BTech CS
+STU061,0.0,4000.0,In-campus Hostel,19.0,Male,In-campus,Bidholi,2.0,B.Des
+STU062,12000.0,10500.0,PG,20.0,Female,Out-campus,Kandoli,2.0,BBA
+STU063,10000.0,,Out-campus Hostel,20.0,Male,Out-campus,Bidholi,3.0,BTech CS
+STU064,8000.0,6500.0,In-campus Hostel,20.0,Female,In-campus,Bidholi,3.0,BTech CS
+STU065,14000.0,16000.0,Flat,21.0,Female,,Bidholi,3.0,B.Des
+STU066,12000.0,11000.0,Flat/PG,20.0,Male,Out-campus,Kandoli,3.0,BTech CS
+STU067,9000.0,7500.0,Out-campus Hostel,20.0,,Out-campus,Bidholi,3.0,BBA
+STU068,6000.0,18000.0,In-campus Hostel,20.0,Male,In-campus,Bidholi,3.0,BTech CS
+STU069,12000.0,14000.0,Flat,21.0,Female,Out-campus,Bidholi,4.0,BBA
+STU070,13000.0,12000.0,PG,21.0,Male,Out-campus,Bidholi,,BTech CS
+STU071,10000.0,8000.0,In-campus Hostel,22.0,Female,In-campus,Bidholi,4.0,B.Des
+STU072,17000.0,19000.0,Flat,21.0,Male,Out-campus,Kandoli,4.0,B Pharma
+STU073,11000.0,9000.0,Home,21.0,Female,Out-campus,Bidholi,4.0,B.Pharma
+STU074,8000.0,,PG,21.0,Male,Out-campus,Bidholi,4.0,BBA
+STU075,7000.0,5500.0,In-campus Hostel,21.0,Fem.,In-campus,Bidholi,4.0,BTech CS
+STU076,,15500.0,Flat,21.0,Male,Out-campus,Bidholi,4.0,BTech CS
+STU077,12000.0,10000.0,Home,20.0,Female,Out-campus,Kandoli,3.0,B.Pharma
+STU078,5000.0,4000.0,In-campus Hostel,18.0,Female,In-campus,Bidholi,1.0,B.Des
+STU079,,,,,,,Bidholi,,
+STU080,,4.0,,,,,,,
+STU081,4000.0,3200.0,In-campus Hostel,18.0,Male,In-campus,Bidholi,1.0,BTech CS
+STU082,8000.0,6500.0,Flat,19.0,Female,Out-campus,Bidholi,1.0,BBA
+STU083,12000.0,0.0,Flat,20.0,Male,Out-campus,Bidholi,3.0,BTech CS
+STU084,11000.0,9500.0,PG,21.0,Female,Out-campus,Bidholi,4.0,B Tech Computer Science
+STU085,13000.0,12000.0,PG,21.0,Male,Out-campus,Bidholi,,BTech CS

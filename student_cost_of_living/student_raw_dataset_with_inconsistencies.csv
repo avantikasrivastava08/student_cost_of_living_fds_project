@@ -1,0 +1,86 @@
+﻿Name,Allowance,Expenditure,Stay,Age,Gender,Locality,Campus,Year,Course
+Sanchita,"10,000",12–13k,Hostel,19,Female,Out-campus,Bidoli,2,BTech CSE Data Science
+Pawni,"3,000","4,000",Hostel,19,Female,Out-campus,Bidoli,2,BTech CSE Data Science
+Veer,"5,000","10,000",Hostel,18,—,Out-campus,Bidoli,2,BTech CSE Data Science
+Adi,"3,000","4,000",Flat,19,—,Out-campus,Bidoli,2,BTech Cyber
+Paridhi,"15,000","12,000",Flat,20,—,Out-campus,Bidoli,2,Design
+Khushi,"5,000","13,000",Home,20,—,—,Bidoli,2,BTech CSE Data Science
+Bhumika,"4,000",—,In-campus Hostel,20,Female,In-campus,Bidoli,2,BTech CSE Data Science
+Mridul,"2,000","10,000",PG,19,Male,Out-campus,Bidoli,2,BTech CSE Data Science
+Tarani,"6,000","5,500",In-campus,18,Female,In-campus,Bidoli,2,BTech Aerospace
+Ananya,"10,000","9,000",In-campus,19,Female,In-campus,Bidoli,2,BTech CSE Data Science
+Aarav,"4,000","3,200",In-campus Hostel,18,Male,In-campus,Bidholi,1,BTech CS
+Aditi,"5,000","4,100",In-campus Hostel,18,Femle,In-campus,Bidholi,1,BBA
+Rishabh,"6,000","5,500",Out Campus,19,Male,Out-campus,Bidholi,1,BTech CS
+Myra,"3,500",,In-campus Hostel,18,Female,In-campus,Bidholi,1,B.Des
+Arjun,"7,000","6,200",PG,19,Male,Out-campus,Bidholi,1,Btech CSE
+Kiara,-500,"3,600",In-campus Hostel,18,Female,In-campus,Bidholi,1,B.Pharma
+Dev,"5,000",60000,Out-campus Hostel,19,Male,Out-campus,Bidholi,1,BTech CS
+Anushka,"8,000","6,500",Flat,19,FEMALE,Out-campus,Bidholi,1,BBA
+Kabir,"3,000","2,500",In-campus Hostel,25,Male,In-campus,Bidholi,1,BTech CS
+Meera,NA,"5,000",Home,19,Female,Out-campus,Kandoli,1,B.Des
+Vivaan,"8,000","7,000",Out-campus Hostel,19,Male,Out-campus,bidholi ,2,BTech CS
+  Vivaan ,"7,000","5,500",In-campus Hostel,19,Female,In-campus,Bidholi,2,BBA
+Reyansh,"12,000","14,000",Flat,20,Male,Out-campus,Bidholi,Second,BTech CS
+Siya,"5,000",14k,In-campus Hostel,19,Female,In-campus,Bidholi,2,B.Pharma
+Dhruv,"9,000","8,000",PG,19,Male,Out campus ,Bidholi,2,BTech CS
+Navya,"10,000","9,000",in-campus hostel,20,Female,Out-campus,Bidholi,2,B.Des
+Atharv,"6,000","5,000",In-campus Hostel,-1,Male,In-campus,Bidholi,2,BTech CS
+Riya,"8,000","7,200",Out-campus Hostel,19,F,Out-campus,Bidholi,2,BBA
+Yash,999999,"3,500",In-campus Hostel,19,Male,In-campus,Bidholi,2,B.Pharma
+Saanvi,"11,000","10,000",Flat,20,Female,Out-campus,Kandoli,2,BBA 
+Aditya,"12,000",0,Flat,20,Male,Out-campus,Bidholi,3,BTech CS
+Nandini,"9,000","7,500",Flat ,20,Female,In-campus,Bidholi,3,B.Des
+Kunal,"15,000","17,000",Flat,21,Male,Out-campus,BIDHOLI,3,BTech CS
+Prisha,"10,000","8,500",PG,20,Malee,Out-campus,Bidholi,3,BBA
+Harsh,"8,000","7,000",Out-campus Hostel,twenty,Male,Out-campus,Bidholi,3,B.Pharma
+Tanvi,,"5,800",In-campus Hostel,20,Female,In-campus,Bidholi,3,BTech CS
+Siddharth,"13,000","14,500",Flat,21,Male,Out-campus,Kandoli,3,B. Pharma
+Isha,"11,000",-2500,PG,20,Female,Out-campus,Bidholi,3,B.Des
+Manav,"9,000","8,200",Out-campus Hostel,20,Male,Incampus,Bidholi,3,BBA
+Avni,"6,000","5,000",Hostel,20,Female,In-campus,Bidholi,3,B.Pharma
+Aarav,"14,000","13,000",Flat,21,Male,Out-campus,Bidholi,4,BTech CS
+Kriti,"12,000","10,000",PG,21,female ,Out-campus,Bidholi,4,BBA
+Rudra,"10,000","9,000",Out-campus Hostel,21,Male,Out-campus,Bidholi,5,BTech CS
+Diya,"8,000","12,00O",In-campus Hostel,21,Female,In-campus,Bidholi,4,B.Des
+Aryan,"18,000","20,000",Flat,21,Male,Out-campus,,4,BTech CS
+Muskan,"11,000","9,500",PG,21,Female,Out-campus,Bidholi,4,B Tech Computer Science
+Parth,"₹8,000","6,000",In-campus Hostel,21,Male,In-campus,Bidholi,4,BBA
+Sneha,"15,000","13,000",Flat,17,Female,Out-campus,Bidholi,4,B.Des
+Vihaan,"5,000","4,000",PG/Hostel,18,Male,In-campus,Bidholi,1,BTech CS
+Radhika,"6,000","5,000",Out-campus Hostel,19,unknown,Out-campus,Bidholi,1,B.Pharma
+Om,"8,000",250000,Flat,19,Male,Out-campus,Bidholi,1,BBA
+Aanya,"4,000","3,000",In-campus Hostel,18,Female,Out-campus,Bidholi,1,B.Des
+Nandini ,"7,000","6,000",PG,19,Male,Out-campus,Kandoli,1,BTech CS
+Pihu,ten thousand,"4,000",In-campus Hostel,18,Female,In-campus,Bidholi,1,BBA
+Laksh,"10,000","11,000",Flat,19,Male,Out-campus,Bidholi,1,B.DES
+Mahi,"6,000","5,500",Out-campus Hostel,19,Female,Out-campus,Bidholi,Third,B.Des
+Samar,"8,000","9,500 ",PG,19,Male,Out-campus,Bidholi,2,BTech CS
+Ira,"7,000","5,500",IN CAMPUS HOSTEL,19,Female,In-campus,Bidholi,2,B.Pharma
+Nikhil,"13,000","15,000",Flat,20,Mlae,Out-campus,Kandoli,2,BBA
+Tara,"9,000","8,000",Out-campus Hostel,21 years,Female,Out-campus,Bidholi,2,BTech CS
+Abeer,0,"4,000",In-campus Hostel,19,Male,In-campus,Bidholi,2,B.Des
+Shanaya,"12,000","10,500",PG,20,Female,Out-campus,Kandoli ,2,BBA
+Pranav,"10,000",missing,Out-campus Hostel,20,Male,Out-campus,Bidholi,3,BTech CS
+Mahima,"8,000","6,500",In-campus Hostel,20,Female,In-campus,Bidholi,3,Btech CS
+Zoya,"14,000","16,000",Flat,21,Female,—,Bidholi,3,B.Des
+Rohan,"12,000","11,000",Flat/PG,20,Male,Out-campus,Kandoli,3,BTech CS
+Srishti,"9,000","7,500",Out-campus Hostel,20,,Out-campus,Bidholi,3,BBA
+Akash,"6,000","18,000",In-campus Hostel,20,Male,In-campus,Bidholi,3,BTech CS
+Esha," 12,000 ","14,000",Flat,21,Female,Out-campus,Bidholi,4,BBA
+Varun,"13,000","12,000",PG,21,Male,Out-campus,Bidholi,0,BTech CS
+Samaira,"10,000","8,000",In-campus Hostel,22,Female,In-campus,Bidholi,4,B.Des
+Neil,"17,000","19,000",Flat,21,Male,Out-campus,Kandoli,4,B Pharma
+Kashvi,"11,000","9,000",home,21,Female,Out-campus,Bidholi,4,B.Pharma
+Rudransh,"8,000",NA,PG,21,Male,Out-campus,Bidholi,4,BBA
+Aashi,"7,000","5,500",In-campus Hostel,21,Fem.,In-campus,Bidholi,4,BTech CS
+Devansh,500000,"15,500",Flat,21,Male,Out-campus,Bidholi,4,BTech CS
+Nitya,"12,000","10,000",Home,20,Female,out campus,Kandoli,3,B.Pharma
+Reya,"5,000","4,000",In-campus Hostel,18,Female,In-campus,Bidholi,1,B.Des
+,,,,,,,Bidholi Campus,,
+,,4.000,,,,,,,
+Aarav,"4,000","3,200",In-campus Hostel,18,Male,In-campus,Bidholi,1,BTech CS
+Anushka,"8,000","6,500",Flat,19,FEMALE,Out-campus,Bidholi,1,BBA
+Aditya,"12,000",0,Flat,20,Male,Out-campus,Bidholi,3,BTech CS
+Muskan,"11,000","9,500",PG,21,Female,Out-campus,Bidholi,4,B Tech Computer Science
+Varun,"13,000","12,000",PG,21,Male,Out-campus,Bidholi,0,BTech CS

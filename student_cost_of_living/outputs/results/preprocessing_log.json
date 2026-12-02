@@ -1,0 +1,55 @@
+{
+  "records_in": 85,
+  "duplicates_removed": 5,
+  "duplicate_ids_removed": [
+    "STU081",
+    "STU082",
+    "STU083",
+    "STU084",
+    "STU085"
+  ],
+  "records_after_dedup": 80,
+  "unique_values_before": {
+    "gender": 3,
+    "course": 12,
+    "stay": 10
+  },
+  "unique_values_after": {
+    "gender": 2,
+    "course": 7,
+    "stay_detail": 8
+  },
+  "expenditure_iqr_fence_hi": 28875.0,
+  "expenditure_outliers": [
+    {
+      "student_id": "STU017",
+      "allowance": 5000.0,
+      "expenditure": 60000.0
+    }
+  ],
+  "allowance_zero_ids": [
+    "STU061"
+  ],
+  "expenditure_zero_ids": [
+    "STU031"
+  ],
+  "ml_rows": 71,
+  "missing_after_step2": {
+    "allowance": 8,
+    "expenditure": 8,
+    "spending_ratio": 16,
+    "balance": 15,
+    "spending_category": 16,
+    "allowance_band": 8,
+    "stay": 2,
+    "stay_detail": 2,
+    "stay_group": 2,
+    "age": 3,
+    "gender": 8,
+    "locality": 4,
+    "campus": 2,
+    "year": 4,
+    "course": 2,
+    "course_group": 2
+  }
+}
